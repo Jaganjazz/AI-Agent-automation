@@ -1,3 +1,12 @@
+
+
+
+
+
+
+
+<img width="1366" height="768" alt="ai agent" src="https://github.com/user-attachments/assets/9a709008-aef1-4c34-9fa6-6670a91db69b" />
+
 # AI Agent – Intelligent Workflow Automation
 
 An AI-powered workflow automation project built using n8n.
